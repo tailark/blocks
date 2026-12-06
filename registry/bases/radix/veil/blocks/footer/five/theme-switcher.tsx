@@ -10,7 +10,7 @@ type ThemeOption = 'system' | 'light' | 'dark'
 
 export const ThemeSwitcher = () => {
     const { theme, setTheme } = useTheme()
-    const [hoveredTheme, setHoveredTheme] = useState(null)
+    const [hoveredTheme, setHoveredTheme] = useState<ThemeOption | null>(null)
 
     const selectedTheme = (theme ?? 'system') as ThemeOption
 

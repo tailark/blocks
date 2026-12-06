@@ -1,5 +1,6 @@
 import { Button } from '@/registry/bases/base/mist/ui/button'
 import { Check } from 'lucide-react'
+import Link from 'next/link'
 import { Card } from '@/registry/bases/base/mist/ui/card'
 import { Spotify } from '@/registry/core/ui/svgs/spotify'
 import { SupabaseFull } from '@/registry/core/ui/svgs/supabase'
@@ -24,7 +25,11 @@ export default function Pricing() {
                                 </span>
 
                                 <div className="flex justify-center">
-                                    <Button size="lg">Get started</Button>
+                                    <Button
+                                        nativeButton={false}
+                                        render={<Link href="#">Get started</Link>}
+                                        size="lg"
+                                    />
                                 </div>
 
                                 <p className="text-muted-foreground mt-12 text-sm">Includes : Security, Unlimited Storage, Payment, Search engine, and all features</p>

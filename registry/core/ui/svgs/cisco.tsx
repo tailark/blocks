@@ -1,5 +1,5 @@
 import type { SVGProps } from 'react'
-export const Cisco = (props: SVGProps) => (
+export const Cisco = (props: SVGProps<SVGSVGElement>) => (
     <svg
         width="1em"
         height="1em"

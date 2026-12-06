@@ -1,6 +1,6 @@
 import type { SVGProps } from 'react'
 
-export function MagicUI(props: SVGProps) {
+export function MagicUI(props: SVGProps<SVGSVGElement>) {
     return (
         <svg
             width="1em"
