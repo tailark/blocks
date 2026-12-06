@@ -8,7 +8,7 @@ import { type ComponentProps, useMemo, useState } from 'react'
 
 type SocialMedia = 'twitter' | 'linkedin' | 'youtube'
 
-function YoutubeIcon(props: ComponentProps) {
+function YoutubeIcon(props: ComponentProps<'svg'>) {
     return (
         <svg
             viewBox="0 0 24 24"
@@ -27,7 +27,7 @@ function YoutubeIcon(props: ComponentProps) {
 }
 
 export const SocialMedias = () => {
-    const [hoveredSocialMedia, setHoveredSocialMedia] = useState(null)
+    const [hoveredSocialMedia, setHoveredSocialMedia] = useState<SocialMedia | null>(null)
 
     const tooltipLabel = useMemo(() => {
         const activeTheme = hoveredSocialMedia ?? 'twitter'

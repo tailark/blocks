@@ -52,7 +52,7 @@ function SelectTrigger({
     )
 }
 
-function SelectContent({ className, children, side = 'bottom', sideOffset = 4, align = 'center', alignOffset = 0, alignItemWithTrigger = true, ...props }: SelectPrimitive.Popup.Props & Pick) {
+function SelectContent({ className, children, side = 'bottom', sideOffset = 4, align = 'center', alignOffset = 0, alignItemWithTrigger = true, ...props }: SelectPrimitive.Popup.Props & Pick<SelectPrimitive.Positioner.Props, 'align' | 'alignOffset' | 'side' | 'sideOffset' | 'alignItemWithTrigger'>) {
     return (
         <SelectPrimitive.Portal>
             <SelectPrimitive.Positioner
@@ -120,7 +120,7 @@ function SelectSeparator({ className, ...props }: SelectPrimitive.Separator.Prop
     )
 }
 
-function SelectScrollUpButton({ className, ...props }: React.ComponentProps) {
+function SelectScrollUpButton({ className, ...props }: React.ComponentProps<typeof SelectPrimitive.ScrollUpArrow>) {
     return (
         <SelectPrimitive.ScrollUpArrow
             data-slot="select-scroll-up-button"
@@ -132,7 +132,7 @@ function SelectScrollUpButton({ className, ...props }: React.ComponentProps) {
     )
 }
 
-function SelectScrollDownButton({ className, ...props }: React.ComponentProps) {
+function SelectScrollDownButton({ className, ...props }: React.ComponentProps<typeof SelectPrimitive.ScrollDownArrow>) {
     return (
         <SelectPrimitive.ScrollDownArrow
             data-slot="select-scroll-down-button"

@@ -1,6 +1,6 @@
 import type { SVGProps } from 'react'
 
-const Neon = (props: SVGProps) => (
+const Neon = (props: SVGProps<SVGSVGElement>) => (
     <svg
         {...props}
         viewBox="0 0 256 256"

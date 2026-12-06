@@ -21,21 +21,23 @@ export default function HeroSection() {
 
                     <div className="flex flex-col items-center gap-2 *:w-full sm:flex-row sm:*:w-auto">
                         <Button
-                            asChild
+                            nativeButton={false}
                             variant="neutral"
-                        >
-                            <Link href="#link">
-                                <span className="text-nowrap">Get Started</span>
-                            </Link>
-                        </Button>
+                            render={
+                                <Link href="#link">
+                                    <span className="text-nowrap">Get Started</span>
+                                </Link>
+                            }
+                        />
                         <Button
-                            asChild
+                            nativeButton={false}
                             variant="ghost"
-                        >
-                            <Link href="#link">
-                                <span className="text-nowrap">View Demo</span>
-                            </Link>
-                        </Button>
+                            render={
+                                <Link href="#link">
+                                    <span className="text-nowrap">View Demo</span>
+                                </Link>
+                            }
+                        />
                     </div>
                 </div>
 

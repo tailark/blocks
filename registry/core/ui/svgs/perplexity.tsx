@@ -1,6 +1,6 @@
 import type { SVGProps } from 'react'
 
-export const Perplexity = (props: SVGProps) => (
+export const Perplexity = (props: SVGProps<SVGSVGElement>) => (
     <svg
         {...props}
         viewBox="0 0 48 48"

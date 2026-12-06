@@ -25,7 +25,7 @@ const toggleVariants = cva(
     }
 )
 
-function Toggle({ className, variant, size, ...props }: TogglePrimitive.Props & VariantProps) {
+function Toggle({ className, variant, size, ...props }: TogglePrimitive.Props & VariantProps<typeof toggleVariants>) {
     return (
         <TogglePrimitive
             data-slot="toggle"

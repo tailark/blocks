@@ -7,13 +7,13 @@ import { type VariantProps } from 'class-variance-authority'
 import { cn } from '@/registry/core/lib/utils'
 import { toggleVariants } from '@/registry/bases/base/mist/ui/toggle'
 
-const ToggleGroupContext = React.createContext({
+const ToggleGroupContext = React.createContext<VariantProps<typeof toggleVariants>>({
     size: 'default',
     variant: 'default',
 })
 
 type ToggleGroupProps = ToggleGroupPrimitive.Props &
-    VariantProps & {
+    VariantProps<typeof toggleVariants> & {
         type?: 'single' | 'multiple'
     }
 
@@ -32,7 +32,7 @@ function ToggleGroup({ className, variant, size, children, type, multiple, ...pr
     )
 }
 
-function ToggleGroupItem({ className, children, variant, size, ...props }: TogglePrimitive.Props & VariantProps) {
+function ToggleGroupItem({ className, children, variant, size, ...props }: TogglePrimitive.Props & VariantProps<typeof toggleVariants>) {
     const context = React.useContext(ToggleGroupContext)
 
     return (

@@ -1,5 +1,6 @@
 import { Button } from '@/registry/bases/base/mist/ui/button'
 import { Check } from 'lucide-react'
+import Link from 'next/link'
 import { Card, CardHeader, CardTitle, CardDescription } from '@/registry/bases/base/mist/ui/card'
 
 export default function Pricing() {
@@ -21,11 +22,11 @@ export default function Pricing() {
                                 </CardHeader>
                                 <div className="border-y px-8 py-4">
                                     <Button
+                                        nativeButton={false}
+                                        render={<Link href="#">Get Started</Link>}
                                         className="w-full"
                                         variant="neutral"
-                                    >
-                                        Get Started
-                                    </Button>
+                                    />
                                 </div>
 
                                 <ul
@@ -55,11 +56,10 @@ export default function Pricing() {
                                     </CardHeader>
                                     <div className="@3xl:mx-0 -mx-1 border-y px-8 py-4">
                                         <Button
-                                            asChild
+                                            nativeButton={false}
+                                            render={<Link href="#">Get Started</Link>}
                                             className="w-full"
-                                        >
-                                            Get Started
-                                        </Button>
+                                        />
                                     </div>
 
                                     <ul
@@ -89,12 +89,11 @@ export default function Pricing() {
                                 </CardHeader>
                                 <div className="border-y px-8 py-4">
                                     <Button
-                                        asChild
+                                        nativeButton={false}
+                                        render={<Link href="#">Get Started</Link>}
                                         className="w-full"
                                         variant="neutral"
-                                    >
-                                        Get Started
-                                    </Button>
+                                    />
                                 </div>
 
                                 <ul

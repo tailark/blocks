@@ -15,7 +15,7 @@ import { cn } from '@/registry/core/lib/utils'
 type Feature = 'seamless-integrations' | 'real-time-sync' | 'developer-first' | 'enterprise-ready'
 
 export default function Features() {
-    const [feature, setFeature] = useState('seamless-integrations')
+    const [feature, setFeature] = useState<Feature>('seamless-integrations')
     return (
         <section className="bg-background @container py-24">
             <div className="@2xl:grid-cols-2 mx-auto grid max-w-3xl gap-6 px-6">

@@ -10,7 +10,7 @@ type HoverCardProps = HoverCardPrimitive.Root.Props & {
     closeDelay?: number
 }
 
-const HoverCardDelayContext = React.createContext({})
+const HoverCardDelayContext = React.createContext<Pick<HoverCardProps, 'openDelay' | 'closeDelay'>>({})
 
 function HoverCard({ openDelay, closeDelay, children, ...props }: HoverCardProps) {
     return (
@@ -36,7 +36,7 @@ function HoverCardTrigger({ delay, closeDelay, ...props }: HoverCardPrimitive.Tr
     )
 }
 
-type HoverCardContentProps = HoverCardPrimitive.Popup.Props & Pick
+type HoverCardContentProps = HoverCardPrimitive.Popup.Props & Pick<HoverCardPrimitive.Positioner.Props, 'align' | 'side' | 'sideOffset'>
 
 function HoverCardContent({ className, align = 'center', sideOffset = 4, side, ...props }: HoverCardContentProps) {
     return (
